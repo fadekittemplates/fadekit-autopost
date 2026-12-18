@@ -1,0 +1,52 @@
+name: FadeKit autopost
+
+on:
+  schedule:
+    # Every day at 13:43 UTC = 18:43 in Pakistan (evening, when people scroll).
+    - cron: "43 13 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: show the next post without publishing"
+        type: boolean
+        default: true
+      only:
+        description: "Post to one platform only (leave empty for both)"
+        type: choice
+        options: ["", "instagram", "facebook"]
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Publish next post
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          ONLY: ${{ inputs.only }}
+        run: python post.py
+      - name: Save progress to queue.json
+        if: always()
+        run: |
+          if ! git diff --quiet queue.json; then
+            git config user.name "fadekit-autopost"
+            git config user.email "autopost@users.noreply.github.com"
+            git add queue.json
+            git commit -m "autopost: update queue"
+            git push
+          fi
