@@ -33,11 +33,11 @@
       "errors": {
         "instagram": {
           "message": "POST 17841458837568837/media failed (400): API access blocked.",
-          "at": "2026-12-18T14:26:15Z"
+          "at": "2026-12-19T14:08:55Z"
         },
         "facebook": {
           "message": "POST 1520830417778622/photos failed (400): Cannot call API for app 1679607637190274 on behalf of user 122103565695582464",
-          "at": "2026-12-18T14:26:15Z"
+          "at": "2026-12-19T14:08:55Z"
         }
       }
     },
