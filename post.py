@@ -13,6 +13,10 @@ Environment:
   GRAPH_VERSION     Graph API version, default v26.0
   DRY_RUN           "1" = print what would be posted, call nothing, change nothing
   ONLY              optional: "instagram" or "facebook" to post to one platform only
+
+A queue item with "video": "reels/name.mp4" (a file in this repo) is posted as a Reel on both
+Instagram and Facebook, uploaded straight from the file (no public URL needed). Items with
+"image" are posted as photos, as before.
 """
 import json, os, sys, time
 from datetime import datetime, timezone
@@ -43,6 +47,63 @@ def call(method, path, session, **params):
         msg = err.get("message", str(err)) if isinstance(err, dict) else str(err)
         raise PostError(f"{method} {path} failed ({r.status_code}): {msg}")
     return body
+
+
+def rupload(session, url, token, path):
+    """Send a video file to Meta's upload host (resumable upload, sent in one piece)."""
+    size = os.path.getsize(path)
+    with open(path, "rb") as fh:
+        r = session.request("POST", url, data=fh.read(), timeout=600,
+                            headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
+    try:
+        body = r.json()
+    except ValueError:
+        body = {"raw": r.text[:300]}
+    if r.status_code >= 400 or "error" in body or body.get("success") is False:
+        raise PostError(f"Video upload failed ({r.status_code}): {body.get('error', body)}")
+    return body
+
+
+def video_path(item):
+    path = os.path.join(os.path.dirname(QUEUE), item["video"])
+    if not os.path.exists(path):
+        raise PostError(f"Video file {item['video']} is not in the repo.")
+    return path
+
+
+def wait_ready(container, token, session, wait, tries, what):
+    for _ in range(tries):
+        status = call("GET", container, session, fields="status_code", access_token=token).get("status_code")
+        if status == "FINISHED":
+            return
+        if status in ("ERROR", "EXPIRED"):
+            raise PostError(f"Instagram could not process the {what} (status {status}).")
+        time.sleep(wait)
+    raise PostError(f"Instagram took too long to process the {what}.")
+
+
+def post_instagram_reel(item, token, session, wait=6, tries=60):
+    ig = os.environ["IG_USER_ID"]
+    path = video_path(item)
+    container = call("POST", f"{ig}/media", session, media_type="REELS", upload_type="resumable",
+                     caption=item["caption_ig"], share_to_feed="true", thumb_offset="600", access_token=token)["id"]
+    ver = os.environ.get("GRAPH_VERSION", "v26.0")
+    rupload(session, f"https://rupload.facebook.com/ig-api-upload/{ver}/{container}", token, path)
+    wait_ready(container, token, session, wait, tries, "video")
+    return call("POST", f"{ig}/media_publish", session, creation_id=container, access_token=token)["id"]
+
+
+def post_facebook_reel(item, token, session):
+    page = os.environ["FB_PAGE_ID"]
+    path = video_path(item)
+    vid = call("POST", f"{page}/video_reels", session, upload_phase="start", access_token=token)["video_id"]
+    ver = os.environ.get("GRAPH_VERSION", "v26.0")
+    rupload(session, f"https://rupload.facebook.com/video-upload/{ver}/{vid}", token, path)
+    done = call("POST", f"{page}/video_reels", session, upload_phase="finish", video_id=vid,
+                video_state="PUBLISHED", description=item["caption_fb"], access_token=token)
+    if not done.get("success", True):
+        raise PostError(f"Facebook did not accept the reel: {done}")
+    return vid
 
 
 def image_url(item):
@@ -96,9 +157,11 @@ def run(session=None, now=None):
     only = os.environ.get("ONLY")
     if only:
         wanted = [p for p in wanted if p == only]
-    url = image_url(item)
+    is_video = bool(item.get("video"))
+    url = None if is_video else image_url(item)
     left = sum(1 for i in queue["posts"] if next_item({"posts": [i]}))
-    print(f"Next post: {item['id']} -> {', '.join(wanted) or 'nothing'} | image {url} | {left} post(s) left in queue")
+    media = f"video {item['video']}" if is_video else f"image {url}"
+    print(f"Next post: {item['id']} -> {', '.join(wanted) or 'nothing'} | {media} | {left} post(s) left in queue")
 
     if os.environ.get("DRY_RUN") == "1":
         for p in wanted:
@@ -112,7 +175,10 @@ def run(session=None, now=None):
     failures = []
     for p in wanted:
         try:
-            pid = post_instagram(item, url, token, session) if p == "instagram" else post_facebook(item, url, token, session)
+            if is_video:
+                pid = post_instagram_reel(item, token, session) if p == "instagram" else post_facebook_reel(item, token, session)
+            else:
+                pid = post_instagram(item, url, token, session) if p == "instagram" else post_facebook(item, url, token, session)
             item.setdefault("posted", {})[p] = {"id": pid, "at": stamp}
             item.get("errors", {}).pop(p, None)
             print(f"Posted to {p}: {pid}")
