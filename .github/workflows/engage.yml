@@ -1,0 +1,55 @@
+name: FadeKit engage
+
+on:
+  schedule:
+    # Replies to price/link questions on our own posts: every hour at :17.
+    - cron: "17 * * * *"
+    # Daily list of posts to comment on: 03:05 UTC = 08:05 in Pakistan.
+    - cron: "5 3 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "replies or list"
+        type: choice
+        options: ["replies", "list"]
+        default: "replies"
+      dry_run:
+        description: "Dry run: show what would be replied, change nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  engage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Run
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '5 3 * * *' && 'list' || 'replies') }}
+        run: python engage.py "$MODE"
+      - name: Save the daily list
+        if: github.event.schedule == '5 3 * * *' || inputs.mode == 'list'
+        run: |
+          if [ -n "$(git status --porcelain ENGAGE.md)" ]; then
+            git config user.name "fadekit-autopost"
+            git config user.email "autopost@users.noreply.github.com"
+            git add ENGAGE.md
+            git commit -m "engage: daily list"
+            git pull --rebase
+            git push
+          fi
