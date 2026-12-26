@@ -1,405 +1,465 @@
 {
-  "posts": [
-    {
-      "id": "01-kit-01-launch",
-      "image": "kit-01-launch.jpg",
-      "caption_ig": "New in the shop: 5 one-page websites in one kit. Barbershop, hair salon, family clinic, gym and restaurant.\nCopy one, put in a client's details, publish free, and charge for the setup. Selling guide included.\n$39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner",
-      "caption_fb": "New: the Local Business Website Kit. 5 one-page websites (barbershop, hair salon, family clinic, gym, restaurant) you can customise and sell to local businesses. Selling guide included. $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "18064694792649431",
-          "at": "2026-12-18T01:38:03Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122099955795587074",
-          "at": "2026-12-18T01:38:03Z"
-        }
-      }
+ "posts": [
+  {
+   "id": "01-kit-01-launch",
+   "image": "kit-01-launch.jpg",
+   "caption_ig": "New in the shop: 5 one-page websites in one kit. Barbershop, hair salon, family clinic, gym and restaurant.\nCopy one, put in a client's details, publish free, and charge for the setup. Selling guide included.\n$39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner",
+   "caption_fb": "New: the Local Business Website Kit. 5 one-page websites (barbershop, hair salon, family clinic, gym, restaurant) you can customise and sell to local businesses. Selling guide included. $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "18064694792649431",
+     "at": "2026-12-18T01:38:03Z"
     },
-    {
-      "id": "02-barber-post2",
-      "image": "barber-post2.jpg",
-      "caption_ig": "Green, navy or white. Change one word in the file and the whole site switches.\nBarbershop website template, $19. Link in bio.\n\n#barbershop #barber #barberlife #websitetemplate #barberbusiness #smallbusiness",
-      "caption_fb": "Green, navy or white: change one word and the whole barbershop site switches colour. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "18136761965509578",
-          "at": "2026-12-19T19:50:35Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122101666425587074",
-          "at": "2026-12-19T19:50:35Z"
-        }
-      },
-      "errors": {}
-    },
-    {
-      "id": "03-kit-02-salon",
-      "image": "kit-02-salon.jpg",
-      "caption_ig": "The salon site from the Local Business Website Kit: a service menu with 'from' prices, stylist profiles and a booking request form.\nPart of the 5-site kit, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #hairsalon",
-      "caption_fb": "The hair salon site from the kit: service menu with 'from' prices, stylists and a booking form. One of 5 sites in the Local Business Website Kit.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "18143011537659092",
-          "at": "2026-12-20T14:29:01Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122102559867587074",
-          "at": "2026-12-20T14:29:01Z"
-        }
-      }
-    },
-    {
-      "id": "04-kit-06-guide",
-      "image": "kit-06-guide.jpg",
-      "caption_ig": "Templates are easy to find. Clients aren't.\nThe Local Business Website Kit includes a selling guide: where to find businesses without a website, what to charge, what to say, and how to deliver in an afternoon.\nLink in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #freelancing",
-      "caption_fb": "The kit comes with a selling guide: finding local businesses without a website, pricing, outreach messages and a delivery checklist.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "18030192851939895",
-          "at": "2026-12-21T14:27:22Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122103765327587074",
-          "at": "2026-12-21T14:27:22Z"
-        }
-      }
-    },
-    {
-      "id": "05-kit-03-clinic",
-      "image": "kit-03-clinic.jpg",
-      "caption_ig": "The clinic site: same-day care front and centre, doctors, services and opening hours. Clean, calm, easy to read on a phone.\nPart of the Local Business Website Kit. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner",
-      "caption_fb": "The family clinic site from the kit: services, doctors and hours, clean and easy to read on any phone.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "17973599376220129",
-          "at": "2026-12-22T14:27:48Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122104858287587074",
-          "at": "2026-12-22T14:27:48Z"
-        }
-      }
-    },
-    {
-      "id": "06-barber-post3",
-      "image": "barber-post3.jpg",
-      "caption_ig": "Everything a barbershop site needs, nothing it doesn't. Prices, hours, barbers, gallery, booking form, and a guide to put it online free.\n$19. Link in bio.\n\n#barbershop #barber #barberlife #websitetemplate #barberbusiness #smallbusiness",
-      "caption_fb": "Everything a barbershop website needs: prices, hours, barbers, gallery and a booking form. Plus a guide to put it online free. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "17920651041508900",
-          "at": "2026-12-23T14:28:53Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122105950323587074",
-          "at": "2026-12-23T14:28:53Z"
-        }
-      }
-    },
-    {
-      "id": "07-kit-04-gym",
-      "image": "kit-04-gym.jpg",
-      "caption_ig": "The gym site: memberships board, coaches and a free-week signup form. Bold type for a bold business.\nPart of the Local Business Website Kit. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #gym",
-      "caption_fb": "The gym site from the kit: memberships, coaches and a free-week signup form.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "posted": {
-        "instagram": {
-          "id": "18029291003941395",
-          "at": "2026-12-24T14:26:05Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122107100889587074",
-          "at": "2026-12-24T14:26:05Z"
-        }
-      }
-    },
-    {
-      "id": "08-reel-barbershop",
-      "caption_ig": "This is what your barbershop website could look like by tonight.\nPhoto hero, price menu, barbers, gallery, and booking built in: customers pick the barber and the time, you get the request.\nNo monthly fees. $19. Link in bio.\n\n#barbershop #barber #barberlife #websitedesign #barbershopwebsite #smallbusiness",
-      "caption_fb": "Your barbershop website, ready tonight: photo hero, price menu, barbers, gallery and booking built in. No monthly fees. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "video": "reels/reel-barbershop.mp4",
-      "posted": {
-        "instagram": {
-          "id": "18115471601226364",
-          "at": "2026-12-25T14:25:26Z"
-        },
-        "facebook": {
-          "id": "3807008279829131",
-          "at": "2026-12-25T14:25:26Z"
-        }
-      }
-    },
-    {
-      "id": "09-kit-01-five",
-      "caption_ig": "Five local business websites, five different looks: barber, hair salon, family clinic, gym and restaurant.\nEvery one has online booking built in, real photos and its own logo.\n5 sites, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #smallbusiness #webdesigner #htmltemplate",
-      "caption_fb": "Five ready websites with five different looks, each with booking built in. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-01-five.jpg",
-      "posted": {
-        "instagram": {
-          "id": "18005223852051854",
-          "at": "2026-12-26T14:12:39Z"
-        },
-        "facebook": {
-          "id": "1520830417778622_122108121969587074",
-          "at": "2026-12-26T14:12:39Z"
-        }
-      }
-    },
-    {
-      "id": "10-reel-salon",
-      "caption_ig": "A salon website that books itself. Clients pick a service, a stylist and a time, and the request lands in your inbox.\n5 sites, $39. Link in bio.\n\n#hairsalon #salonowner #hairstylist #websitedesign #webdesigner #smallbusiness",
-      "caption_fb": "A salon website that books itself: service, stylist, time. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "video": "reels/reel-salon.mp4"
-    },
-    {
-      "id": "11-bs-01-phone",
-      "caption_ig": "Customers book on their phone while you're mid-fade.\nPick a service, pick a barber, pick a time. The request lands in your email.\nBarbershop website template, $19. Link in bio.\n\n#barbershop #barber #barberlife #barbershopwebsite #smallbusiness #websitetemplate",
-      "caption_fb": "Customers book on their phone while you cut: service, barber, time. Requests land in your email. Barbershop website template, $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/bs-01-phone.jpg"
-    },
-    {
-      "id": "12-kit-cl-01-phone",
-      "caption_ig": "A clinic website patients trust: same-day booking, doctor profiles, FAQ and opening hours.\n5 sites, $39. Link in bio.\n\n#clinic #healthcare #medicalwebsite #webdesign #webdesigner #smallbusiness",
-      "caption_fb": "A family clinic website with same-day booking, doctor profiles and FAQ. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-cl-01-phone.jpg"
-    },
-    {
-      "id": "13-reel-gym",
-      "caption_ig": "A gym website with muscle. Classes, plans, coaches and free-trial booking on one fast page.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #fitnessbusiness #personaltrainer #webdesign #smallbusiness",
-      "caption_fb": "A bold gym website: classes, plans, coaches and free-trial booking. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "video": "reels/reel-gym.mp4"
-    },
-    {
-      "id": "14-kit-sa-02-booking",
-      "caption_ig": "Service. Stylist. Time. Booking is built into the salon site, with no monthly booking-app fees.\n5 sites, $39. Link in bio.\n\n#hairsalon #salonowner #onlinebooking #webdesign #smallbusiness #webdesigner",
-      "caption_fb": "Built-in salon booking: service, stylist, time. No monthly app fees. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-sa-02-booking.jpg"
-    },
-    {
-      "id": "15-bs-03-booking",
-      "caption_ig": "Service. Barber. Day. Time. Done.\nBooking is built into the template. No booking app, no subscription: requests come straight to your email and you confirm by text.\nLink in bio.\n\n#barbershop #barber #onlinebooking #barbershopwebsite #smallbusiness #websitetemplate",
-      "caption_fb": "Booking built in: service, barber, day, time. No booking app subscription, requests come to your email.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/bs-03-booking.jpg"
-    },
-    {
-      "id": "16-reel-clinic",
-      "caption_ig": "Calm, clean and easy to book. This is the clinic site from the kit, scrolled on a phone.\n5 sites, $39. Link in bio.\n\n#clinic #doctor #medicalwebsite #webdesign #webdesigner #smallbusiness",
-      "caption_fb": "The clinic website from the kit: calm, clean, easy to book. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "video": "reels/reel-clinic.mp4"
-    },
-    {
-      "id": "17-kit-gy-02-booking",
-      "caption_ig": "Class, day, time. Free-trial requests go straight to the gym's inbox.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #fitnessbusiness #onlinebooking #webdesign #smallbusiness",
-      "caption_fb": "Gym free-trial booking built in: class, day, time. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-gy-02-booking.jpg"
-    },
-    {
-      "id": "18-kit-re-01-phone",
-      "caption_ig": "A restaurant site that takes bookings: tabbed menu, story, hours and table reservations.\n5 sites, $39. Link in bio.\n\n#restaurant #restaurantowner #foodbusiness #webdesign #webdesigner #smallbusiness",
-      "caption_fb": "A restaurant website with a tabbed menu and table reservations. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-re-01-phone.jpg"
-    },
-    {
-      "id": "19-reel-restaurant",
-      "caption_ig": "Long lunches, grilled over charcoal. The restaurant site from the kit, with menu tabs and table booking.\n5 sites, $39. Link in bio.\n\n#restaurant #restaurantowner #foodbusiness #webdesign #webdesigner #smallbusiness",
-      "caption_fb": "The restaurant website from the kit: menu tabs and table booking. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "video": "reels/reel-restaurant.mp4"
-    },
-    {
-      "id": "20-bs-04-themes",
-      "caption_ig": "Parlour, Midnight or Oxblood?\nThree colour themes in one template. Change one word in the file and the whole site switches.\nLink in bio.\n\n#barbershop #barber #branding #websitedesign #barbershopwebsite #websitetemplate",
-      "caption_fb": "Three colour themes in one barbershop template: change one word and the whole site switches. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/bs-04-themes.jpg"
-    },
-    {
-      "id": "21-kit-02-included",
-      "caption_ig": "What's inside the kit: 5 complete sites, booking on every one, photos, fonts and logos, a go-live guide and a selling guide for pitching local shops.\n5 sites, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #smallbusiness #webdesigner #htmltemplate",
-      "caption_fb": "Inside the kit: 5 sites, booking, photos, logos, go-live guide and a selling guide. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-02-included.jpg"
-    },
-    {
-      "id": "22-kit-cl-02-booking",
-      "caption_ig": "Visit type, doctor, time. Patients book in a minute and you confirm by text.\n5 sites, $39. Link in bio.\n\n#clinic #healthcare #onlinebooking #webdesign #smallbusiness #webdesigner",
-      "caption_fb": "Clinic booking built in: visit type, doctor, time. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-cl-02-booking.jpg"
-    },
-    {
-      "id": "23-kit-gy-01-phone",
-      "caption_ig": "Lift heavy, leave strong. The gym site looks loud on every phone.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #fitnessbusiness #webdesign #webdesigner #smallbusiness",
-      "caption_fb": "The gym website from the kit, made for phones. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-gy-01-phone.jpg"
-    },
-    {
-      "id": "24-kit-re-02-booking",
-      "caption_ig": "Guests, day, time, table. Reservations come in by email, with no booking-app fees.\n5 sites, $39. Link in bio.\n\n#restaurant #restaurantowner #onlinebooking #webdesign #smallbusiness #webdesigner",
-      "caption_fb": "Restaurant table booking built in, no booking-app fees. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-re-02-booking.jpg"
-    },
-    {
-      "id": "25-bs-02-desktop",
-      "caption_ig": "Sharp cuts deserve a sharp website.\nThe barbershop template just got a full redesign: real photos, an Open now badge that follows your hours, and online booking.\nLink in bio.\n\n#barbershop #barber #webdesign #websitetemplate #barberbusiness #smallbusiness",
-      "caption_fb": "The barbershop website template has been fully redesigned: real photos, an Open now badge and online booking built in.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/bs-02-desktop.jpg"
-    },
-    {
-      "id": "26-kit-sa-01-phone",
-      "caption_ig": "Hair that feels like you, only more rested. The salon site in the kit, ready for a local salon.\n5 sites, $39. Link in bio.\n\n#hairsalon #salonowner #hairstylist #webdesign #smallbusiness #webdesigner",
-      "caption_fb": "The salon website from the kit, ready for a local salon. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-sa-01-phone.jpg"
-    },
-    {
-      "id": "27-kit-gy-03-desktop",
-      "caption_ig": "Loud, bold and ready to sell to your local gym.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #freelancewebdesigner #webdesign #smallbusiness #webdesigner",
-      "caption_fb": "A bold gym website, ready to sell to your local gym. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-gy-03-desktop.jpg"
-    },
-    {
-      "id": "28-kit-re-03-desktop",
-      "caption_ig": "Sunny, hungry, ready to sell. Show this to the restaurant down the road.\n5 sites, $39. Link in bio.\n\n#restaurant #freelancewebdesigner #webdesign #smallbusiness #webdesigner #foodbusiness",
-      "caption_fb": "A restaurant website you can sell to the place down the road. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-re-03-desktop.jpg"
-    },
-    {
-      "id": "29-bs-05-inside",
-      "caption_ig": "Everything in the $19 barbershop template:\nPhoto hero with an Open now badge\nPrice menu with times\nBarber profiles with Book buttons\nGallery, reviews, hours, map\nA guide to go live free in 5 minutes\nLink in bio.\n\n#barbershop #barber #barberlife #websitetemplate #smallbusiness #barbershopwebsite",
-      "caption_fb": "What's inside the $19 barbershop template: photo hero, price menu, barbers, gallery, reviews, hours, map, booking, and a guide to go live free.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/bs-05-inside.jpg"
-    },
-    {
-      "id": "30-kit-cl-03-desktop",
-      "caption_ig": "Calm, clean and ready to sell to your local clinic.\n5 sites, $39. Link in bio.\n\n#clinic #freelancewebdesigner #webdesign #smallbusiness #webdesigner #healthcare",
-      "caption_fb": "A clinic website ready to sell to your local clinic. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-cl-03-desktop.jpg"
-    },
-    {
-      "id": "31-kit-sa-03-desktop",
-      "caption_ig": "Soft, elegant and ready to sell to your local salon.\n5 sites, $39. Link in bio.\n\n#hairsalon #freelancewebdesigner #webdesign #smallbusiness #webdesigner #salonowner",
-      "caption_fb": "A salon website ready to sell to your local salon. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
-      "platforms": [
-        "instagram",
-        "facebook"
-      ],
-      "image": "v2/kit-sa-03-desktop.jpg"
+    "facebook": {
+     "id": "1520830417778622_122099955795587074",
+     "at": "2026-12-18T01:38:03Z"
     }
-  ]
+   }
+  },
+  {
+   "id": "02-barber-post2",
+   "image": "barber-post2.jpg",
+   "caption_ig": "Green, navy or white. Change one word in the file and the whole site switches.\nBarbershop website template, $19. Link in bio.\n\n#barbershop #barber #barberlife #websitetemplate #barberbusiness #smallbusiness",
+   "caption_fb": "Green, navy or white: change one word and the whole barbershop site switches colour. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "18136761965509578",
+     "at": "2026-12-19T19:50:35Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122101666425587074",
+     "at": "2026-12-19T19:50:35Z"
+    }
+   },
+   "errors": {}
+  },
+  {
+   "id": "03-kit-02-salon",
+   "image": "kit-02-salon.jpg",
+   "caption_ig": "The salon site from the Local Business Website Kit: a service menu with 'from' prices, stylist profiles and a booking request form.\nPart of the 5-site kit, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #hairsalon",
+   "caption_fb": "The hair salon site from the kit: service menu with 'from' prices, stylists and a booking form. One of 5 sites in the Local Business Website Kit.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "18143011537659092",
+     "at": "2026-12-20T14:29:01Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122102559867587074",
+     "at": "2026-12-20T14:29:01Z"
+    }
+   }
+  },
+  {
+   "id": "04-kit-06-guide",
+   "image": "kit-06-guide.jpg",
+   "caption_ig": "Templates are easy to find. Clients aren't.\nThe Local Business Website Kit includes a selling guide: where to find businesses without a website, what to charge, what to say, and how to deliver in an afternoon.\nLink in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #freelancing",
+   "caption_fb": "The kit comes with a selling guide: finding local businesses without a website, pricing, outreach messages and a delivery checklist.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "18030192851939895",
+     "at": "2026-12-21T14:27:22Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122103765327587074",
+     "at": "2026-12-21T14:27:22Z"
+    }
+   }
+  },
+  {
+   "id": "05-kit-03-clinic",
+   "image": "kit-03-clinic.jpg",
+   "caption_ig": "The clinic site: same-day care front and centre, doctors, services and opening hours. Clean, calm, easy to read on a phone.\nPart of the Local Business Website Kit. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner",
+   "caption_fb": "The family clinic site from the kit: services, doctors and hours, clean and easy to read on any phone.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "17973599376220129",
+     "at": "2026-12-22T14:27:48Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122104858287587074",
+     "at": "2026-12-22T14:27:48Z"
+    }
+   }
+  },
+  {
+   "id": "06-barber-post3",
+   "image": "barber-post3.jpg",
+   "caption_ig": "Everything a barbershop site needs, nothing it doesn't. Prices, hours, barbers, gallery, booking form, and a guide to put it online free.\n$19. Link in bio.\n\n#barbershop #barber #barberlife #websitetemplate #barberbusiness #smallbusiness",
+   "caption_fb": "Everything a barbershop website needs: prices, hours, barbers, gallery and a booking form. Plus a guide to put it online free. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "17920651041508900",
+     "at": "2026-12-23T14:28:53Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122105950323587074",
+     "at": "2026-12-23T14:28:53Z"
+    }
+   }
+  },
+  {
+   "id": "07-kit-04-gym",
+   "image": "kit-04-gym.jpg",
+   "caption_ig": "The gym site: memberships board, coaches and a free-week signup form. Bold type for a bold business.\nPart of the Local Business Website Kit. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #htmltemplate #smallbusiness #webdesigner #gym",
+   "caption_fb": "The gym site from the kit: memberships, coaches and a free-week signup form.\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "instagram": {
+     "id": "18029291003941395",
+     "at": "2026-12-24T14:26:05Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122107100889587074",
+     "at": "2026-12-24T14:26:05Z"
+    }
+   }
+  },
+  {
+   "id": "08-reel-barbershop",
+   "caption_ig": "This is what your barbershop website could look like by tonight.\nPhoto hero, price menu, barbers, gallery, and booking built in: customers pick the barber and the time, you get the request.\nNo monthly fees. $19. Link in bio.\n\n#barbershop #barber #barberlife #websitedesign #barbershopwebsite #smallbusiness",
+   "caption_fb": "Your barbershop website, ready tonight: photo hero, price menu, barbers, gallery and booking built in. No monthly fees. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "video": "reels/reel-barbershop.mp4",
+   "posted": {
+    "instagram": {
+     "id": "18115471601226364",
+     "at": "2026-12-25T14:25:26Z"
+    },
+    "facebook": {
+     "id": "3807008279829131",
+     "at": "2026-12-25T14:25:26Z"
+    }
+   }
+  },
+  {
+   "id": "09-kit-01-five",
+   "caption_ig": "Five local business websites, five different looks: barber, hair salon, family clinic, gym and restaurant.\nEvery one has online booking built in, real photos and its own logo.\n5 sites, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #smallbusiness #webdesigner #htmltemplate",
+   "caption_fb": "Five ready websites with five different looks, each with booking built in. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-01-five.jpg",
+   "posted": {
+    "instagram": {
+     "id": "18005223852051854",
+     "at": "2026-12-26T14:12:39Z"
+    },
+    "facebook": {
+     "id": "1520830417778622_122108121969587074",
+     "at": "2026-12-26T14:12:39Z"
+    }
+   }
+  },
+  {
+   "id": "10-vo-kit",
+   "video": "reels/vo-kit.mp4",
+   "caption_ig": "I built 5 websites you can sell to local shops: barber, salon, clinic, gym and restaurant. Every one takes bookings.\n\nAll 5 for $39, link in bio.\n\n#webdesign #freelancer #websitetemplate #smallbusiness #webdesigner",
+   "caption_fb": "I built 5 websites you can sell to local shops: barber, salon, clinic, gym and restaurant. Every one takes bookings.\n\nAll 5 for $39: https://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "11-vo-barber-a",
+   "video": "reels/vo-barber-a.mp4",
+   "caption_ig": "Still taking bookings on WhatsApp at midnight? Let customers pick a barber, a day and a time themselves.\n\n$19, link in bio.\n\n#barbershop #barber #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Still taking bookings on WhatsApp at midnight? Let customers pick a barber, a day and a time themselves.\n\n$19: https://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "12-vo-salon-a",
+   "video": "reels/vo-salon-a.mp4",
+   "caption_ig": "Full on Saturday, empty on Tuesday? Let clients book online any time.\n\n$19, link in bio.\n\n#hairsalon #salonowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Full on Saturday, empty on Tuesday? Let clients book online any time.\n\n$19: https://fadekit.gumroad.com/l/hair-salon-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "13-vo-gym-a",
+   "video": "reels/vo-gym-a.mp4",
+   "caption_ig": "No website, no new members. Classes, plans, coaches and free-trial booking on one page.\n\n$19, link in bio.\n\n#gym #gymowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "No website, no new members. Classes, plans, coaches and free-trial booking on one page.\n\n$19: https://fadekit.gumroad.com/l/gym-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "14-vo-clinic-a",
+   "video": "reels/vo-clinic-a.mp4",
+   "caption_ig": "Patients Google you before they call. Doctors, hours and same-day booking on one calm page.\n\n$19, link in bio.\n\n#clinic #healthcare #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Patients Google you before they call. Doctors, hours and same-day booking on one calm page.\n\n$19: https://fadekit.gumroad.com/l/clinic-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "15-vo-restaurant-a",
+   "video": "reels/vo-restaurant-a.mp4",
+   "caption_ig": "Stop losing tables to unanswered DMs. Guests book a table, you get an email.\n\n$19, link in bio.\n\n#restaurant #restaurantowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Stop losing tables to unanswered DMs. Guests book a table, you get an email.\n\n$19: https://fadekit.gumroad.com/l/restaurant-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "16-vo-barber-b",
+   "video": "reels/vo-barber-b.mp4",
+   "caption_ig": "Want your first web design client this week? Show a local barbershop this.\n\n$19, link in bio.\n\n#barbershop #barber #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Want your first web design client this week? Show a local barbershop this.\n\n$19: https://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "17-vo-salon-b",
+   "video": "reels/vo-salon-b.mp4",
+   "caption_ig": "Stop sending your price list as a screenshot. Put it on a real website.\n\n$19, link in bio.\n\n#hairsalon #salonowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Stop sending your price list as a screenshot. Put it on a real website.\n\n$19: https://fadekit.gumroad.com/l/hair-salon-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "18-vo-gym-b",
+   "video": "reels/vo-gym-b.mp4",
+   "caption_ig": "This is what a gym website should look like. Loud, bold and built for phones.\n\n$19, link in bio.\n\n#gym #gymowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "This is what a gym website should look like. Loud, bold and built for phones.\n\n$19: https://fadekit.gumroad.com/l/gym-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "19-vo-restaurant-b",
+   "video": "reels/vo-restaurant-b.mp4",
+   "caption_ig": "Your food looks amazing. Does your website?\n\n$19, link in bio.\n\n#restaurant #restaurantowner #webdesign #smallbusiness #websitetemplate",
+   "caption_fb": "Your food looks amazing. Does your website?\n\n$19: https://fadekit.gumroad.com/l/restaurant-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "id": "20-bs-01-phone",
+   "caption_ig": "Customers book on their phone while you're mid-fade.\nPick a service, pick a barber, pick a time. The request lands in your email.\nBarbershop website template, $19. Link in bio.\n\n#barbershop #barber #barberlife #barbershopwebsite #smallbusiness #websitetemplate",
+   "caption_fb": "Customers book on their phone while you cut: service, barber, time. Requests land in your email. Barbershop website template, $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/bs-01-phone.jpg"
+  },
+  {
+   "id": "21-kit-cl-01-phone",
+   "caption_ig": "A clinic website patients trust: same-day booking, doctor profiles, FAQ and opening hours.\n5 sites, $39. Link in bio.\n\n#clinic #healthcare #medicalwebsite #webdesign #webdesigner #smallbusiness",
+   "caption_fb": "A family clinic website with same-day booking, doctor profiles and FAQ. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-cl-01-phone.jpg"
+  },
+  {
+   "id": "22-kit-sa-02-booking",
+   "caption_ig": "Service. Stylist. Time. Booking is built into the salon site, with no monthly booking-app fees.\n5 sites, $39. Link in bio.\n\n#hairsalon #salonowner #onlinebooking #webdesign #smallbusiness #webdesigner",
+   "caption_fb": "Built-in salon booking: service, stylist, time. No monthly app fees. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-sa-02-booking.jpg"
+  },
+  {
+   "id": "23-bs-03-booking",
+   "caption_ig": "Service. Barber. Day. Time. Done.\nBooking is built into the template. No booking app, no subscription: requests come straight to your email and you confirm by text.\nLink in bio.\n\n#barbershop #barber #onlinebooking #barbershopwebsite #smallbusiness #websitetemplate",
+   "caption_fb": "Booking built in: service, barber, day, time. No booking app subscription, requests come to your email.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/bs-03-booking.jpg"
+  },
+  {
+   "id": "24-kit-gy-02-booking",
+   "caption_ig": "Class, day, time. Free-trial requests go straight to the gym's inbox.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #fitnessbusiness #onlinebooking #webdesign #smallbusiness",
+   "caption_fb": "Gym free-trial booking built in: class, day, time. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-gy-02-booking.jpg"
+  },
+  {
+   "id": "25-kit-re-01-phone",
+   "caption_ig": "A restaurant site that takes bookings: tabbed menu, story, hours and table reservations.\n5 sites, $39. Link in bio.\n\n#restaurant #restaurantowner #foodbusiness #webdesign #webdesigner #smallbusiness",
+   "caption_fb": "A restaurant website with a tabbed menu and table reservations. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-re-01-phone.jpg"
+  },
+  {
+   "id": "26-bs-04-themes",
+   "caption_ig": "Parlour, Midnight or Oxblood?\nThree colour themes in one template. Change one word in the file and the whole site switches.\nLink in bio.\n\n#barbershop #barber #branding #websitedesign #barbershopwebsite #websitetemplate",
+   "caption_fb": "Three colour themes in one barbershop template: change one word and the whole site switches. $19\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/bs-04-themes.jpg"
+  },
+  {
+   "id": "27-kit-02-included",
+   "caption_ig": "What's inside the kit: 5 complete sites, booking on every one, photos, fonts and logos, a go-live guide and a selling guide for pitching local shops.\n5 sites, $39. Link in bio.\n\n#webdesign #websitetemplate #freelancewebdesigner #smallbusiness #webdesigner #htmltemplate",
+   "caption_fb": "Inside the kit: 5 sites, booking, photos, logos, go-live guide and a selling guide. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-02-included.jpg"
+  },
+  {
+   "id": "28-kit-cl-02-booking",
+   "caption_ig": "Visit type, doctor, time. Patients book in a minute and you confirm by text.\n5 sites, $39. Link in bio.\n\n#clinic #healthcare #onlinebooking #webdesign #smallbusiness #webdesigner",
+   "caption_fb": "Clinic booking built in: visit type, doctor, time. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-cl-02-booking.jpg"
+  },
+  {
+   "id": "29-kit-gy-01-phone",
+   "caption_ig": "Lift heavy, leave strong. The gym site looks loud on every phone.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #fitnessbusiness #webdesign #webdesigner #smallbusiness",
+   "caption_fb": "The gym website from the kit, made for phones. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-gy-01-phone.jpg"
+  },
+  {
+   "id": "30-kit-re-02-booking",
+   "caption_ig": "Guests, day, time, table. Reservations come in by email, with no booking-app fees.\n5 sites, $39. Link in bio.\n\n#restaurant #restaurantowner #onlinebooking #webdesign #smallbusiness #webdesigner",
+   "caption_fb": "Restaurant table booking built in, no booking-app fees. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-re-02-booking.jpg"
+  },
+  {
+   "id": "31-bs-02-desktop",
+   "caption_ig": "Sharp cuts deserve a sharp website.\nThe barbershop template just got a full redesign: real photos, an Open now badge that follows your hours, and online booking.\nLink in bio.\n\n#barbershop #barber #webdesign #websitetemplate #barberbusiness #smallbusiness",
+   "caption_fb": "The barbershop website template has been fully redesigned: real photos, an Open now badge and online booking built in.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/bs-02-desktop.jpg"
+  },
+  {
+   "id": "32-kit-sa-01-phone",
+   "caption_ig": "Hair that feels like you, only more rested. The salon site in the kit, ready for a local salon.\n5 sites, $39. Link in bio.\n\n#hairsalon #salonowner #hairstylist #webdesign #smallbusiness #webdesigner",
+   "caption_fb": "The salon website from the kit, ready for a local salon. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-sa-01-phone.jpg"
+  },
+  {
+   "id": "33-kit-gy-03-desktop",
+   "caption_ig": "Loud, bold and ready to sell to your local gym.\n5 sites, $39. Link in bio.\n\n#gym #gymowner #freelancewebdesigner #webdesign #smallbusiness #webdesigner",
+   "caption_fb": "A bold gym website, ready to sell to your local gym. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-gy-03-desktop.jpg"
+  },
+  {
+   "id": "34-kit-re-03-desktop",
+   "caption_ig": "Sunny, hungry, ready to sell. Show this to the restaurant down the road.\n5 sites, $39. Link in bio.\n\n#restaurant #freelancewebdesigner #webdesign #smallbusiness #webdesigner #foodbusiness",
+   "caption_fb": "A restaurant website you can sell to the place down the road. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-re-03-desktop.jpg"
+  },
+  {
+   "id": "35-bs-05-inside",
+   "caption_ig": "Everything in the $19 barbershop template:\nPhoto hero with an Open now badge\nPrice menu with times\nBarber profiles with Book buttons\nGallery, reviews, hours, map\nA guide to go live free in 5 minutes\nLink in bio.\n\n#barbershop #barber #barberlife #websitetemplate #smallbusiness #barbershopwebsite",
+   "caption_fb": "What's inside the $19 barbershop template: photo hero, price menu, barbers, gallery, reviews, hours, map, booking, and a guide to go live free.\n\nhttps://fadekit.gumroad.com/l/barbershop-website-template",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/bs-05-inside.jpg"
+  },
+  {
+   "id": "36-kit-cl-03-desktop",
+   "caption_ig": "Calm, clean and ready to sell to your local clinic.\n5 sites, $39. Link in bio.\n\n#clinic #freelancewebdesigner #webdesign #smallbusiness #webdesigner #healthcare",
+   "caption_fb": "A clinic website ready to sell to your local clinic. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-cl-03-desktop.jpg"
+  },
+  {
+   "id": "37-kit-sa-03-desktop",
+   "caption_ig": "Soft, elegant and ready to sell to your local salon.\n5 sites, $39. Link in bio.\n\n#hairsalon #freelancewebdesigner #webdesign #smallbusiness #webdesigner #salonowner",
+   "caption_fb": "A salon website ready to sell to your local salon. 5 sites, $39\n\nhttps://fadekit.gumroad.com/l/local-business-website-kit",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "image": "v2/kit-sa-03-desktop.jpg"
+  }
+ ]
 }
