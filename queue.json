@@ -169,7 +169,17 @@
         "instagram",
         "facebook"
       ],
-      "image": "v2/kit-01-five.jpg"
+      "image": "v2/kit-01-five.jpg",
+      "posted": {
+        "instagram": {
+          "id": "18005223852051854",
+          "at": "2026-12-26T14:12:39Z"
+        },
+        "facebook": {
+          "id": "1520830417778622_122108121969587074",
+          "at": "2026-12-26T14:12:39Z"
+        }
+      }
     },
     {
       "id": "10-reel-salon",
