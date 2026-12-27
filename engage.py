@@ -108,16 +108,18 @@ def run_replies(session=None):
                 me = me or call("GET", ig, session, fields="username")["username"]
                 total += reply_ig(item, posted["instagram"]["id"], me, session, dry, log)
             except PostError as e:
-                errors.append(f"instagram {item['id']}: {e}")
+                if "does not exist" not in str(e):  # archived or deleted posts can't be read; skip them
+                    errors.append(f"instagram {item['id']}: {e}")
         if posted.get("facebook"):
             try:
                 total += reply_fb(item, posted["facebook"]["id"], page, session, dry, log)
             except PostError as e:
-                errors.append(f"facebook {item['id']}: {e}")
+                if "does not exist" not in str(e):
+                    errors.append(f"facebook {item['id']}: {e}")
     print("\n".join(log) or "No new comments asking about price or links.")
     if errors:
         print("\nProblems:\n" + "\n".join(errors[:10]))
-        if any("permission" in e.lower() or "(#10)" in e or "(#200)" in e for e in errors):
+        if any("(#10)" in e or "(#200)" in e or "permission" in e.lower() and "does not exist" not in e for e in errors):
             print("\nThe token is missing comment permissions. See the top of engage.py.")
     return total, errors
 
