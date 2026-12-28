@@ -209,7 +209,17 @@
       "platforms": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "posted": {
+        "instagram": {
+          "id": "18117560741241938",
+          "at": "2026-12-28T14:29:45Z"
+        },
+        "facebook": {
+          "id": "2523202348531579",
+          "at": "2026-12-28T14:29:45Z"
+        }
+      }
     },
     {
       "id": "12-vo-salon-a",
