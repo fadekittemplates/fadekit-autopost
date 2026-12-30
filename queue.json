@@ -249,7 +249,17 @@
       "platforms": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "posted": {
+        "instagram": {
+          "id": "18656111428031458",
+          "at": "2026-12-30T14:28:57Z"
+        },
+        "facebook": {
+          "id": "1665514998020834",
+          "at": "2026-12-30T14:28:57Z"
+        }
+      }
     },
     {
       "id": "14-vo-clinic-a",
