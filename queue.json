@@ -269,7 +269,17 @@
       "platforms": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "posted": {
+        "instagram": {
+          "id": "18115741610246531",
+          "at": "2026-12-31T14:29:05Z"
+        },
+        "facebook": {
+          "id": "2109964086335461",
+          "at": "2026-12-31T14:29:05Z"
+        }
+      }
     },
     {
       "id": "15-vo-restaurant-a",
