@@ -289,7 +289,17 @@
       "platforms": [
         "instagram",
         "facebook"
-      ]
+      ],
+      "posted": {
+        "instagram": {
+          "id": "18137175922685257",
+          "at": "2027-01-01T14:27:45Z"
+        },
+        "facebook": {
+          "id": "1717049670059893",
+          "at": "2027-01-01T14:27:45Z"
+        }
+      }
     },
     {
       "id": "16-vo-barber-b",
